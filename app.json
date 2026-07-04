@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Task Manager App",
+    "slug": "taskmanagerapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.taskmanagerapp.productivityapp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to the camera to take photos for task management."
+      }
+    },
+    "android": {
+      "package": "com.taskmanagerapp.productivityapp",
+      "permissions": ["CAMERA"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
